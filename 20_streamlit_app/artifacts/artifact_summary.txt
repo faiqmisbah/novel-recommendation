@@ -1,0 +1,11 @@
+Source books: D:\Project\dataanalysis\novel-recommender\06_dataset_final\final_books_corrected.csv
+Source interactions: D:\Project\dataanalysis\novel-recommender\06_dataset_final\final_interactions_corrected.csv.gz
+Books: 62,168
+Interactions: 3,070,371
+TF-IDF shape: (62168, 80000)
+
+Artifacts:
+books_app.csv
+interactions_app.csv.gz
+tfidf_matrix.npz
+tfidf_vectorizer.pkl

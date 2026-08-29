@@ -1,0 +1,53 @@
+# Python / Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large Datasets and Generated Files
+*.json.gz
+01_eda_initial/
+02_eda_recommender/
+03_eda_language/
+04_eda_sparsity/
+05_eda_final/
+06_dataset_final/
+07_train_test_split/
+08_baseline_popularity/
+08b_prepare_cold_start/
+09_collaborative_filtering/
+10_content_based/
+11_hybrid_recommendation/
+12_validation/
+13_final_evaluation/
+14_error_analysis/
+15_improved_analysis/
+15b_corrected_analysis/
+16_visualization/
+17_final_results/
+18_model_selection/
+18b_evaluation_audit/
+19_recommender_prototype/
+
+# Ignore all data files by default
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.npz
+
+# Allow Streamlit app artifacts
+!20_streamlit_app/artifacts/books_app.csv
+!20_streamlit_app/artifacts/interactions_app.csv.gz
+!20_streamlit_app/artifacts/tfidf_vectorizer.pkl
+!20_streamlit_app/artifacts/tfidf_matrix.npz
+!20_streamlit_app/artifacts/artifact_summary.txt
